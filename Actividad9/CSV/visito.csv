@@ -1,0 +1,13 @@
+:START_ID(Usuario),:END_ID(Lugar),fecha,puntuacion,es_favorito
+Laura Salas,Parque Ecologico,2026-05-21,4,False
+Daniel Moreno,Centro Gastronomico,2026-05-10,5,True
+Daniel Moreno,Teatro Central,2026-05-24,5,True
+Daniel Moreno,Parque Simon Bolivar,2026-05-25,4,False
+Sara Vargas,Museo Nacional,2026-05-11,5,True
+Camila Suarez,Parque Ecologico,2026-05-12,4,False
+Mateo Castro,Playa Dorada,2026-05-13,5,True
+Valeria Cruz,Teatro Central,2026-05-14,4,False
+Nicolas Perez,Museo Interactivo,2026-05-15,5,True
+Laura Salas,Parque Natural,2026-05-16,5,True
+Juan Herrera,Centro Historico,2026-05-17,4,False
+Paola Diaz,Jardin Botanico,2026-05-18,5,True

@@ -1,0 +1,461 @@
+// ======================================================
+// RELACIONES COMPLETAS DEL PROYECTO 9
+// ======================================================
+
+
+
+// ======================================================
+// DEFINE_ESTILO (Lugar -> Interes)
+// ======================================================
+
+MATCH (l:Lugar {nombre:'Mirador Turistico'})
+MATCH (i:Interes {nombre:'#Aventura'})
+CREATE (l)-[:DEFINE_ESTILO {
+relevancia:'Alta'
+}]->(i);
+
+
+MATCH (l:Lugar {nombre:'Centro Gastronomico'})
+MATCH (i:Interes {nombre:'#Gastronomia'})
+CREATE (l)-[:DEFINE_ESTILO {
+relevancia:'Alta'
+}]->(i);
+
+MATCH (l:Lugar {nombre:'Museo Nacional'})
+MATCH (i:Interes {nombre:'#Arte'})
+CREATE (l)-[:DEFINE_ESTILO {
+relevancia:'Alta'
+}]->(i);
+
+MATCH (l:Lugar {nombre:'Parque Ecologico'})
+MATCH (i:Interes {nombre:'#Naturaleza'})
+CREATE (l)-[:DEFINE_ESTILO {
+relevancia:'Alta'
+}]->(i);
+
+MATCH (l:Lugar {nombre:'Playa Dorada'})
+MATCH (i:Interes {nombre:'#Playa'})
+CREATE (l)-[:DEFINE_ESTILO {
+relevancia:'Alta'
+}]->(i);
+
+MATCH (l:Lugar {nombre:'Teatro Central'})
+MATCH (i:Interes {nombre:'#Cultura'})
+CREATE (l)-[:DEFINE_ESTILO {
+relevancia:'Media'
+}]->(i);
+
+MATCH (l:Lugar {nombre:'Museo Interactivo'})
+MATCH (i:Interes {nombre:'#Tecnologia'})
+CREATE (l)-[:DEFINE_ESTILO {
+relevancia:'Alta'
+}]->(i);
+
+MATCH (l:Lugar {nombre:'Parque Natural'})
+MATCH (i:Interes {nombre:'#Aventura'})
+CREATE (l)-[:DEFINE_ESTILO {
+relevancia:'Alta'
+}]->(i);
+
+MATCH (l:Lugar {nombre:'Centro Historico'})
+MATCH (i:Interes {nombre:'#Historia'})
+CREATE (l)-[:DEFINE_ESTILO {
+relevancia:'Alta'
+}]->(i);
+
+MATCH (l:Lugar {nombre:'Jardin Botanico'})
+MATCH (i:Interes {nombre:'#Ecoturismo'})
+CREATE (l)-[:DEFINE_ESTILO {
+relevancia:'Alta'
+}]->(i);
+
+MATCH (l:Lugar {nombre:'Mirador Turistico'})
+MATCH (i:Interes {nombre:'#Aventura'})
+CREATE (l)-[:DEFINE_ESTILO {
+relevancia:'Alta'
+}]->(i);
+
+
+
+// ======================================================
+// SITUADO_EN (Lugar -> Ciudad)
+// ======================================================
+
+MATCH (l:Lugar {nombre:'Centro Gastronomico'})
+MATCH (c:Ciudad {nombre:'Cali'})
+CREATE (l)-[:SITUADO_EN {
+barrio:'Granada',
+coordenadas:'3.4516,-76.5320'
+}]->(c);
+
+MATCH (l:Lugar {nombre:'Parque Simon Bolivar'})
+MATCH (c:Ciudad {nombre:'Cali'})
+CREATE (l)-[:SITUADO_EN {
+barrio:'San Fernando',
+coordenadas:'3.4372,-76.5225',
+zona:'Urbana'
+}]->(c);
+
+
+MATCH (l:Lugar {nombre:'Museo Nacional'})
+MATCH (c:Ciudad {nombre:'Bogota'})
+CREATE (l)-[:SITUADO_EN {
+barrio:'Centro',
+coordenadas:'4.6097,-74.0817'
+}]->(c);
+
+MATCH (l:Lugar {nombre:'Parque Ecologico'})
+MATCH (c:Ciudad {nombre:'Medellin'})
+CREATE (l)-[:SITUADO_EN {
+barrio:'El Poblado',
+coordenadas:'6.2442,-75.5812'
+}]->(c);
+
+MATCH (l:Lugar {nombre:'Playa Dorada'})
+MATCH (c:Ciudad {nombre:'Cartagena'})
+CREATE (l)-[:SITUADO_EN {
+barrio:'Bocagrande',
+coordenadas:'10.3910,-75.4794'
+}]->(c);
+
+MATCH (l:Lugar {nombre:'Teatro Central'})
+MATCH (c:Ciudad {nombre:'Cali'})
+CREATE (l)-[:SITUADO_EN {
+barrio:'San Antonio',
+coordenadas:'3.4372,-76.5225'
+}]->(c);
+
+MATCH (l:Lugar {nombre:'Museo Interactivo'})
+MATCH (c:Ciudad {nombre:'Bogota'})
+CREATE (l)-[:SITUADO_EN {
+barrio:'Teusaquillo',
+coordenadas:'4.6533,-74.0836'
+}]->(c);
+
+MATCH (l:Lugar {nombre:'Parque Natural'})
+MATCH (c:Ciudad {nombre:'Santa Marta'})
+CREATE (l)-[:SITUADO_EN {
+barrio:'Minca',
+coordenadas:'11.2408,-74.1990'
+}]->(c);
+
+MATCH (l:Lugar {nombre:'Centro Historico'})
+MATCH (c:Ciudad {nombre:'Cartagena'})
+CREATE (l)-[:SITUADO_EN {
+barrio:'Getsemani',
+coordenadas:'10.4236,-75.5518'
+}]->(c);
+
+MATCH (l:Lugar {nombre:'Jardin Botanico'})
+MATCH (c:Ciudad {nombre:'Medellin'})
+CREATE (l)-[:SITUADO_EN {
+barrio:'Aranjuez',
+coordenadas:'6.2705,-75.5658'
+}]->(c);
+
+
+
+// ======================================================
+// VISITO (Usuario -> Lugar)
+// ======================================================
+
+MATCH (u:Usuario {nombre:'Laura Salas'})
+MATCH (l:Lugar {nombre:'Parque Ecologico'})
+CREATE (u)-[:VISITO {
+fecha:'2026-05-21',
+puntuacion:4,
+es_favorito:false
+}]->(l);
+
+MATCH (u:Usuario {nombre:'Daniel Moreno'})
+MATCH (l:Lugar {nombre:'Centro Gastronomico'})
+CREATE (u)-[:VISITO {
+fecha:'2026-05-10',
+puntuacion:5,
+es_favorito:true
+}]->(l);
+
+MATCH (u:Usuario {nombre:'Daniel Moreno'})
+MATCH (l:Lugar {nombre:'Teatro Central'})
+CREATE (u)-[:VISITO {
+fecha:'2026-05-24',
+puntuacion:5,
+es_favorito:true
+}]->(l);
+
+MATCH (u:Usuario {nombre:'Daniel Moreno'})
+MATCH (l:Lugar {nombre:'Parque Simon Bolivar'})
+CREATE (u)-[:VISITO {
+fecha:'2026-05-25',
+puntuacion:4,
+es_favorito:false
+}]->(l);
+
+
+MATCH (u:Usuario {nombre:'Sara Vargas'})
+MATCH (l:Lugar {nombre:'Museo Nacional'})
+CREATE (u)-[:VISITO {
+fecha:'2026-05-11',
+puntuacion:5,
+es_favorito:true
+}]->(l);
+
+MATCH (u:Usuario {nombre:'Camila Suarez'})
+MATCH (l:Lugar {nombre:'Parque Ecologico'})
+CREATE (u)-[:VISITO {
+fecha:'2026-05-12',
+puntuacion:4,
+es_favorito:false
+}]->(l);
+
+MATCH (u:Usuario {nombre:'Mateo Castro'})
+MATCH (l:Lugar {nombre:'Playa Dorada'})
+CREATE (u)-[:VISITO {
+fecha:'2026-05-13',
+puntuacion:5,
+es_favorito:true
+}]->(l);
+
+MATCH (u:Usuario {nombre:'Valeria Cruz'})
+MATCH (l:Lugar {nombre:'Teatro Central'})
+CREATE (u)-[:VISITO {
+fecha:'2026-05-14',
+puntuacion:4,
+es_favorito:false
+}]->(l);
+
+MATCH (u:Usuario {nombre:'Nicolas Perez'})
+MATCH (l:Lugar {nombre:'Museo Interactivo'})
+CREATE (u)-[:VISITO {
+fecha:'2026-05-15',
+puntuacion:5,
+es_favorito:true
+}]->(l);
+
+MATCH (u:Usuario {nombre:'Laura Salas'})
+MATCH (l:Lugar {nombre:'Parque Natural'})
+CREATE (u)-[:VISITO {
+fecha:'2026-05-16',
+puntuacion:5,
+es_favorito:true
+}]->(l);
+
+MATCH (u:Usuario {nombre:'Juan Herrera'})
+MATCH (l:Lugar {nombre:'Centro Historico'})
+CREATE (u)-[:VISITO {
+fecha:'2026-05-17',
+puntuacion:4,
+es_favorito:false
+}]->(l);
+
+MATCH (u:Usuario {nombre:'Paola Diaz'})
+MATCH (l:Lugar {nombre:'Jardin Botanico'})
+CREATE (u)-[:VISITO {
+fecha:'2026-05-18',
+puntuacion:5,
+es_favorito:true
+}]->(l);
+
+MATCH (u:Usuario {nombre:'Laura Salas'})
+MATCH (l:Lugar {nombre:'Parque Ecologico'})
+CREATE (u)-[:VISITO {
+fecha:'2026-05-21',
+puntuacion:4,
+es_favorito:false
+}]->(l);
+
+
+// ======================================================
+// AFIN_A (Usuario -> Interes)
+// ======================================================
+
+MATCH (u:Usuario {nombre:'Daniel Moreno'})
+MATCH (i:Interes {nombre:'#Gastronomia'})
+CREATE (u)-[:AFIN_A {
+nivel_afinidad:9
+}]->(i);
+
+MATCH (u:Usuario {nombre:'Sara Vargas'})
+MATCH (i:Interes {nombre:'#Arte'})
+CREATE (u)-[:AFIN_A {
+nivel_afinidad:8
+}]->(i);
+
+MATCH (u:Usuario {nombre:'Mateo Castro'})
+MATCH (i:Interes {nombre:'#Playa'})
+CREATE (u)-[:AFIN_A {
+nivel_afinidad:7
+}]->(i);
+
+MATCH (u:Usuario {nombre:'Laura Salas'})
+MATCH (i:Interes {nombre:'#Aventura'})
+CREATE (u)-[:AFIN_A {
+nivel_afinidad:9
+}]->(i);
+
+MATCH (u:Usuario {nombre:'Paola Diaz'})
+MATCH (i:Interes {nombre:'#Ecoturismo'})
+CREATE (u)-[:AFIN_A {
+nivel_afinidad:8
+}]->(i);
+
+
+
+// ======================================================
+// PROMUEVE (Evento -> Interes)
+// ======================================================
+
+MATCH (e:Evento {nombre:'Festival Gastronomico'})
+MATCH (i:Interes {nombre:'#Gastronomia'})
+CREATE (e)-[:PROMUEVE]->(i);
+
+MATCH (e:Evento {nombre:'Encuentro Artistico'})
+MATCH (i:Interes {nombre:'#Arte'})
+CREATE (e)-[:PROMUEVE]->(i);
+
+MATCH (e:Evento {nombre:'Festival Tecnologico'})
+MATCH (i:Interes {nombre:'#Tecnologia'})
+CREATE (e)-[:PROMUEVE]->(i);
+
+MATCH (e:Evento {nombre:'Festival Musical'})
+MATCH (i:Interes {nombre:'#Musica'})
+CREATE (e)-[:PROMUEVE]->(i);
+
+MATCH (e:Evento {nombre:'Festival Cine'})
+MATCH (i:Interes {nombre:'#Cine'})
+CREATE (e)-[:PROMUEVE]->(i);
+
+
+
+// ======================================================
+// CONOCE_A (Usuario -> Usuario)
+// ======================================================
+
+MATCH (u1:Usuario {nombre:'Daniel Moreno'})
+MATCH (u2:Usuario {nombre:'Sara Vargas'})
+CREATE (u1)-[:CONOCE_A]->(u2);
+
+MATCH (u1:Usuario {nombre:'Sara Vargas'})
+MATCH (u2:Usuario {nombre:'Camila Suarez'})
+CREATE (u1)-[:CONOCE_A]->(u2);
+
+MATCH (u1:Usuario {nombre:'Mateo Castro'})
+MATCH (u2:Usuario {nombre:'Laura Salas'})
+CREATE (u1)-[:CONOCE_A]->(u2);
+
+
+
+// ======================================================
+// SE_HOSPEDO (Usuario -> Alojamiento)
+// ======================================================
+
+MATCH (u:Usuario {nombre:'Sara Vargas'})
+MATCH (a:Alojamiento {nombre:'Hotel Sunrise'})
+CREATE (u)-[:SE_HOSPEDO {
+noches:5,
+motivo:'Turismo',
+mes_viaje:'Julio'
+}]->(a);
+
+MATCH (u:Usuario {nombre:'Mateo Castro'})
+MATCH (a:Alojamiento {nombre:'Hotel Paradise'})
+CREATE (u)-[:SE_HOSPEDO {
+noches:3,
+motivo:'Vacaciones',
+mes_viaje:'Junio'
+}]->(a);
+
+MATCH (u:Usuario {nombre:'Laura Salas'})
+MATCH (a:Alojamiento {nombre:'Hotel Luxury'})
+CREATE (u)-[:SE_HOSPEDO {
+noches:7,
+motivo:'Turismo',
+mes_viaje:'Agosto'
+}]->(a);
+
+
+
+// ======================================================
+// ALOJAMIENTO SITUADO_EN CIUDADES
+// ======================================================
+
+MATCH (a:Alojamiento {nombre:'Hotel Sunrise'})
+MATCH (c:Ciudad {nombre:'Cali'})
+CREATE (a)-[:SITUADO_EN]->(c);
+
+MATCH (a:Alojamiento {nombre:'Hotel Sunrise'})
+MATCH (c:Ciudad {nombre:'Bogota'})
+CREATE (a)-[:SITUADO_EN]->(c);
+
+MATCH (a:Alojamiento {nombre:'Hotel Sunrise'})
+MATCH (c:Ciudad {nombre:'Medellin'})
+CREATE (a)-[:SITUADO_EN]->(c);
+
+MATCH (a:Alojamiento {nombre:'Hotel Sunrise'})
+MATCH (c:Ciudad {nombre:'Cartagena'})
+CREATE (a)-[:SITUADO_EN]->(c);
+
+MATCH (a:Alojamiento {nombre:'Hotel Paradise'})
+MATCH (c:Ciudad {nombre:'Santa Marta'})
+CREATE (a)-[:SITUADO_EN]->(c);
+
+
+
+// ======================================================
+// VIVE_EN (Usuario -> Ciudad)
+// ======================================================
+
+MATCH (u:Usuario {nombre:'Daniel Moreno'})
+MATCH (c:Ciudad {nombre:'Cali'})
+CREATE (u)-[:VIVE_EN {
+barrio_residencia:'Bochalema',
+tiempo_viviendo:5
+}]->(c);
+
+MATCH (u:Usuario {nombre:'Sara Vargas'})
+MATCH (c:Ciudad {nombre:'Bogota'})
+CREATE (u)-[:VIVE_EN {
+barrio_residencia:'Chapinero',
+tiempo_viviendo:3
+}]->(c);
+
+MATCH (u:Usuario {nombre:'Camila Suarez'})
+MATCH (c:Ciudad {nombre:'Medellin'})
+CREATE (u)-[:VIVE_EN {
+barrio_residencia:'El Poblado',
+tiempo_viviendo:2
+}]->(c);
+
+MATCH (u:Usuario {nombre:'Mateo Castro'})
+MATCH (c:Ciudad {nombre:'Cartagena'})
+CREATE (u)-[:VIVE_EN {
+barrio_residencia:'Bocagrande',
+tiempo_viviendo:4
+}]->(c);
+
+
+
+// ======================================================
+// RECOMIENDA (Usuario -> Lugar)
+// ======================================================
+
+MATCH (u:Usuario {nombre:'Daniel Moreno'})
+MATCH (l:Lugar {nombre:'Centro Gastronomico'})
+CREATE (u)-[:RECOMIENDA {
+canal:'Instagram',
+codigo_descuento:'GASTRO10'
+}]->(l);
+
+MATCH (u:Usuario {nombre:'Sara Vargas'})
+MATCH (l:Lugar {nombre:'Museo Nacional'})
+CREATE (u)-[:RECOMIENDA {
+canal:'WhatsApp',
+codigo_descuento:'ARTE15'
+}]->(l);
+
+MATCH (u:Usuario {nombre:'Laura Salas'})
+MATCH (l:Lugar {nombre:'Parque Natural'})
+CREATE (u)-[:RECOMIENDA {
+canal:'TikTok',
+codigo_descuento:'AVENTURA20'
+}]->(l);

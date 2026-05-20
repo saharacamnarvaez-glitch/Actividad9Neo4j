@@ -1,0 +1,11 @@
+:START_ID(Lugar),:END_ID(Ciudad),barrio,coordenadas,zona
+Centro Gastronomico,Cali,Granada,"3.4516,-76.5320",
+Parque Simon Bolivar,Cali,San Fernando,"3.4372,-76.5225",Urbana
+Museo Nacional,Bogota,Centro,"4.6097,-74.0817",
+Parque Ecologico,Medellin,El Poblado,"6.2442,-75.5812",
+Playa Dorada,Cartagena,Bocagrande,"10.3910,-75.4794",
+Teatro Central,Cali,San Antonio,"3.4372,-76.5225",
+Museo Interactivo,Bogota,Teusaquillo,"4.6533,-74.0836",
+Parque Natural,Santa Marta,Minca,"11.2408,-74.1990",
+Centro Historico,Cartagena,Getsemani,"10.4236,-75.5518",
+Jardin Botanico,Medellin,Aranjuez,"6.2705,-75.5658",

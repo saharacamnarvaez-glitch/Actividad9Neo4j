@@ -1,0 +1,16 @@
+id;nombre;estrellas;precio_noche;tipo;pet_friendly
+1;Hotel Sunrise;5;450;Hotel;True
+2;Hotel Premium;4;300;Hotel;False
+3;Hostal Central;3;120;Hostal;True
+4;Hotel Paradise;5;500;Hotel;True
+5;Hotel Ocean;4;350;Hotel;False
+6;Hostal Travel;3;100;Hostal;True
+7;Hotel Imperial;5;550;Hotel;False
+8;Hotel Luxury;5;700;Hotel;True
+9;Hostal Explorer;2;90;Hostal;True
+10;Hotel Green;4;320;Hotel;False
+11;Hotel Colonial;4;280;Hotel;True
+12;Hotel Plaza;3;210;Hotel;False
+13;Hostal Urbano;2;80;Hostal;True
+14;Hotel Sunset;5;600;Hotel;True
+15;Hotel Elite;5;750;Hotel;False

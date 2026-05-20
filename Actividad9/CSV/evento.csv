@@ -1,0 +1,16 @@
+id;nombre;tipo;tematica;sold_out
+1;Festival Cultural;Festival;Cultura;False
+2;Feria Internacional;Feria;Negocios;False
+3;Festival Musical;Festival;Musica;True
+4;Comic Fest;Convencion;Cine;False
+5;Expo Turismo;Expo;Viajes;False
+6;Festival Gastronomico;Festival;Gastronomia;False
+7;Carnaval Regional;Carnaval;Cultura;False
+8;Encuentro Artistico;Festival;Arte;True
+9;Maraton Ciudad;Deportivo;Deportes;False
+10;Festival Tecnologico;Festival;Tecnologia;False
+11;Concierto Internacional;Concierto;Musica;True
+12;Festival Cine;Festival;Cine;False
+13;Encuentro Academico;Academico;Educacion;False
+14;Festival Deportivo;Festival;Deportes;False
+15;Expo Cultura;Expo;Cultura;False

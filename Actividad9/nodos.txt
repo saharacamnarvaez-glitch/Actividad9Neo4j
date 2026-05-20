@@ -1,0 +1,124 @@
+// =============================
+// USUARIOS (15)
+// =============================
+CREATE
+(:Usuario {id:1,nombre:'Daniel Moreno',nacionalidad:'Colombiana',presupuesto_lvl:3,nivel_experto:7}),
+(:Usuario {id:2,nombre:'Sara Vargas',nacionalidad:'Colombiana',presupuesto_lvl:4,nivel_experto:8}),
+(:Usuario {id:3,nombre:'Camila Suarez',nacionalidad:'Mexicana',presupuesto_lvl:2,nivel_experto:5}),
+(:Usuario {id:4,nombre:'Mateo Castro',nacionalidad:'Argentina',presupuesto_lvl:3,nivel_experto:6}),
+(:Usuario {id:5,nombre:'Valeria Cruz',nacionalidad:'Peruana',presupuesto_lvl:5,nivel_experto:9}),
+(:Usuario {id:6,nombre:'Nicolas Perez',nacionalidad:'Colombiana',presupuesto_lvl:2,nivel_experto:4}),
+(:Usuario {id:7,nombre:'Laura Salas',nacionalidad:'Chilena',presupuesto_lvl:4,nivel_experto:8}),
+(:Usuario {id:8,nombre:'Juan Herrera',nacionalidad:'Ecuatoriana',presupuesto_lvl:3,nivel_experto:7}),
+(:Usuario {id:9,nombre:'Paola Diaz',nacionalidad:'Venezolana',presupuesto_lvl:4,nivel_experto:6}),
+(:Usuario {id:10,nombre:'David Rojas',nacionalidad:'Brasileña',presupuesto_lvl:5,nivel_experto:9}),
+(:Usuario {id:11,nombre:'Natalia Ortiz',nacionalidad:'Colombiana',presupuesto_lvl:3,nivel_experto:7}),
+(:Usuario {id:12,nombre:'Sebastian Mora',nacionalidad:'Peruana',presupuesto_lvl:2,nivel_experto:5}),
+(:Usuario {id:13,nombre:'Andrea Silva',nacionalidad:'Mexicana',presupuesto_lvl:4,nivel_experto:8}),
+(:Usuario {id:14,nombre:'Felipe Torres',nacionalidad:'Argentina',presupuesto_lvl:3,nivel_experto:6}),
+(:Usuario {id:15,nombre:'Juliana Gomez',nacionalidad:'Colombiana',presupuesto_lvl:4,nivel_experto:8});
+
+
+// =============================
+// CIUDADES (15)
+// =============================
+CREATE
+(:Ciudad {id:1,nombre:'Cali',clima_dominante:'Tropical',altitud:1018,gentilicio:'Caleño'}),
+(:Ciudad {id:2,nombre:'Bogota',clima_dominante:'Frio',altitud:2640,gentilicio:'Bogotano'}),
+(:Ciudad {id:3,nombre:'Medellin',clima_dominante:'Templado',altitud:1495,gentilicio:'Paisa'}),
+(:Ciudad {id:4,nombre:'Cartagena',clima_dominante:'Calido',altitud:2,gentilicio:'Cartagenero'}),
+(:Ciudad {id:5,nombre:'Barranquilla',clima_dominante:'Calido',altitud:18,gentilicio:'Barranquillero'}),
+(:Ciudad {id:6,nombre:'Santa Marta',clima_dominante:'Calido',altitud:6,gentilicio:'Samario'}),
+(:Ciudad {id:7,nombre:'Pereira',clima_dominante:'Templado',altitud:1411,gentilicio:'Pereirano'}),
+(:Ciudad {id:8,nombre:'Manizales',clima_dominante:'Frio',altitud:2150,gentilicio:'Manizaleño'}),
+(:Ciudad {id:9,nombre:'Bucaramanga',clima_dominante:'Calido',altitud:959,gentilicio:'Santandereano'}),
+(:Ciudad {id:10,nombre:'Pasto',clima_dominante:'Frio',altitud:2527,gentilicio:'Pastuso'}),
+(:Ciudad {id:11,nombre:'Armenia',clima_dominante:'Templado',altitud:1480,gentilicio:'Armenio'}),
+(:Ciudad {id:12,nombre:'Cucuta',clima_dominante:'Calido',altitud:320,gentilicio:'Cucuteño'}),
+(:Ciudad {id:13,nombre:'Villavicencio',clima_dominante:'Calido',altitud:467,gentilicio:'Villavicense'}),
+(:Ciudad {id:14,nombre:'Monteria',clima_dominante:'Calido',altitud:18,gentilicio:'Monteriano'}),
+(:Ciudad {id:15,nombre:'Neiva',clima_dominante:'Calido',altitud:442,gentilicio:'Neivano'});
+
+
+// =============================
+// INTERESES (15)
+// =============================
+CREATE
+(:Interes {id:1,nombre:'#Arte'}),
+(:Interes {id:2,nombre:'#Musica'}),
+(:Interes {id:3,nombre:'#Naturaleza'}),
+(:Interes {id:4,nombre:'#Historia'}),
+(:Interes {id:5,nombre:'#Tecnologia'}),
+(:Interes {id:6,nombre:'#Playa'}),
+(:Interes {id:7,nombre:'#Aventura'}),
+(:Interes {id:8,nombre:'#Cultura'}),
+(:Interes {id:9,nombre:'#Deportes'}),
+(:Interes {id:10,nombre:'#Fotografia'}),
+(:Interes {id:11,nombre:'#Viajes'}),
+(:Interes {id:12,nombre:'#Ecoturismo'}),
+(:Interes {id:13,nombre:'#Arquitectura'}),
+(:Interes {id:14,nombre:'#Gastronomia'}),
+(:Interes {id:15,nombre:'#Cine'});
+
+
+// =============================
+// LUGARES (15)
+// =============================
+CREATE
+(:Lugar {id:1,nombre:'Parque Simon Bolivar',tipo:'Parque',calificacion_avg:4.7,popularidad_actual:90}),
+(:Lugar {id:2,nombre:'Museo Nacional',tipo:'Museo',calificacion_avg:4.9,popularidad_actual:95}),
+(:Lugar {id:3,nombre:'Centro Historico',tipo:'Sitio Historico',calificacion_avg:4.5,popularidad_actual:80}),
+(:Lugar {id:4,nombre:'Plaza Cultural',tipo:'Plaza',calificacion_avg:4.4,popularidad_actual:75}),
+(:Lugar {id:5,nombre:'Parque Ecologico',tipo:'Parque',calificacion_avg:4.8,popularidad_actual:88}),
+(:Lugar {id:6,nombre:'Mirador Turistico',tipo:'Mirador',calificacion_avg:4.6,popularidad_actual:82}),
+(:Lugar {id:7,nombre:'Jardin Botanico',tipo:'Jardin',calificacion_avg:4.9,popularidad_actual:91}),
+(:Lugar {id:8,nombre:'Playa Dorada',tipo:'Playa',calificacion_avg:4.7,popularidad_actual:93}),
+(:Lugar {id:9,nombre:'Teatro Central',tipo:'Teatro',calificacion_avg:4.5,popularidad_actual:77}),
+(:Lugar {id:10,nombre:'Museo Interactivo',tipo:'Museo',calificacion_avg:4.8,popularidad_actual:89}),
+(:Lugar {id:11,nombre:'Cafe Colonial',tipo:'Cafe',calificacion_avg:4.4,popularidad_actual:73}),
+(:Lugar {id:12,nombre:'Acuario Marino',tipo:'Acuario',calificacion_avg:4.9,popularidad_actual:94}),
+(:Lugar {id:13,nombre:'Parque Natural',tipo:'Parque',calificacion_avg:4.7,popularidad_actual:85}),
+(:Lugar {id:14,nombre:'Monumento Historico',tipo:'Monumento',calificacion_avg:4.5,popularidad_actual:79}),
+(:Lugar {id:15,nombre:'Centro Gastronomico',tipo:'Restaurante',calificacion_avg:4.8,popularidad_actual:92});
+
+
+// =============================
+// EVENTOS (15)
+// =============================
+CREATE
+(:Evento {id:1,nombre:'Festival Cultural',tipo:'Festival',tematica:'Cultura',sold_out:false}),
+(:Evento {id:2,nombre:'Feria Internacional',tipo:'Feria',tematica:'Negocios',sold_out:false}),
+(:Evento {id:3,nombre:'Festival Musical',tipo:'Festival',tematica:'Musica',sold_out:true}),
+(:Evento {id:4,nombre:'Comic Fest',tipo:'Convencion',tematica:'Cine',sold_out:false}),
+(:Evento {id:5,nombre:'Expo Turismo',tipo:'Expo',tematica:'Viajes',sold_out:false}),
+(:Evento {id:6,nombre:'Festival Gastronomico',tipo:'Festival',tematica:'Gastronomia',sold_out:false}),
+(:Evento {id:7,nombre:'Carnaval Regional',tipo:'Carnaval',tematica:'Cultura',sold_out:false}),
+(:Evento {id:8,nombre:'Encuentro Artistico',tipo:'Festival',tematica:'Arte',sold_out:true}),
+(:Evento {id:9,nombre:'Maraton Ciudad',tipo:'Deportivo',tematica:'Deportes',sold_out:false}),
+(:Evento {id:10,nombre:'Festival Tecnologico',tipo:'Festival',tematica:'Tecnologia',sold_out:false}),
+(:Evento {id:11,nombre:'Concierto Internacional',tipo:'Concierto',tematica:'Musica',sold_out:true}),
+(:Evento {id:12,nombre:'Festival Cine',tipo:'Festival',tematica:'Cine',sold_out:false}),
+(:Evento {id:13,nombre:'Encuentro Academico',tipo:'Academico',tematica:'Educacion',sold_out:false}),
+(:Evento {id:14,nombre:'Festival Deportivo',tipo:'Festival',tematica:'Deportes',sold_out:false}),
+(:Evento {id:15,nombre:'Expo Cultura',tipo:'Expo',tematica:'Cultura',sold_out:false});
+
+
+// =============================
+// ALOJAMIENTOS (15)
+// =============================
+CREATE
+(:Alojamiento {id:1,nombre:'Hotel Sunrise',estrellas:5,precio_noche:450,tipo:'Hotel',pet_friendly:true}),
+(:Alojamiento {id:2,nombre:'Hotel Premium',estrellas:4,precio_noche:300,tipo:'Hotel',pet_friendly:false}),
+(:Alojamiento {id:3,nombre:'Hostal Central',estrellas:3,precio_noche:120,tipo:'Hostal',pet_friendly:true}),
+(:Alojamiento {id:4,nombre:'Hotel Paradise',estrellas:5,precio_noche:500,tipo:'Hotel',pet_friendly:true}),
+(:Alojamiento {id:5,nombre:'Hotel Ocean',estrellas:4,precio_noche:350,tipo:'Hotel',pet_friendly:false}),
+(:Alojamiento {id:6,nombre:'Hostal Travel',estrellas:3,precio_noche:100,tipo:'Hostal',pet_friendly:true}),
+(:Alojamiento {id:7,nombre:'Hotel Imperial',estrellas:5,precio_noche:550,tipo:'Hotel',pet_friendly:false}),
+(:Alojamiento {id:8,nombre:'Hotel Luxury',estrellas:5,precio_noche:700,tipo:'Hotel',pet_friendly:true}),
+(:Alojamiento {id:9,nombre:'Hostal Explorer',estrellas:2,precio_noche:90,tipo:'Hostal',pet_friendly:true}),
+(:Alojamiento {id:10,nombre:'Hotel Green',estrellas:4,precio_noche:320,tipo:'Hotel',pet_friendly:false}),
+(:Alojamiento {id:11,nombre:'Hotel Colonial',estrellas:4,precio_noche:280,tipo:'Hotel',pet_friendly:true}),
+(:Alojamiento {id:12,nombre:'Hotel Plaza',estrellas:3,precio_noche:210,tipo:'Hotel',pet_friendly:false}),
+(:Alojamiento {id:13,nombre:'Hostal Urbano',estrellas:2,precio_noche:80,tipo:'Hostal',pet_friendly:true}),
+(:Alojamiento {id:14,nombre:'Hotel Sunset',estrellas:5,precio_noche:600,tipo:'Hotel',pet_friendly:true}),
+(:Alojamiento {id:15,nombre:'Hotel Elite',estrellas:5,precio_noche:750,tipo:'Hotel',pet_friendly:false});

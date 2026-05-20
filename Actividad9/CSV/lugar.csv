@@ -1,0 +1,16 @@
+id;nombre;tipo;calificacion_avg;popularidad_actual
+1;Parque Simon Bolivar;Parque;4.7;90
+2;Museo Nacional;Museo;4.9;95
+3;Centro Historico;Sitio Historico;4.5;80
+4;Plaza Cultural;Plaza;4.4;75
+5;Parque Ecologico;Parque;4.8;88
+6;Mirador Turistico;Mirador;4.6;82
+7;Jardin Botanico;Jardin;4.9;91
+8;Playa Dorada;Playa;4.7;93
+9;Teatro Central;Teatro;4.5;77
+10;Museo Interactivo;Museo;4.8;89
+11;Cafe Colonial;Cafe;4.4;73
+12;Acuario Marino;Acuario;4.9;94
+13;Parque Natural;Parque;4.7;85
+14;Monumento Historico;Monumento;4.5;79
+15;Centro Gastronomico;Restaurante;4.8;92
